@@ -19,4 +19,3 @@ imagehash
 pytesseract
 python-multipart
 python-magic
-python-magic-bin

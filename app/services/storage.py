@@ -13,11 +13,11 @@ def save_upload_file(upload_file: UploadFile, directory: str = settings.STORAGE_
         
     # Generate unique filename for storage
     unique_id = str(uuid.uuid4())
-    # Try to keep original extension if available, else omit
     ext = os.path.splitext(upload_file.filename)[1] if upload_file.filename else ""
     storage_filename = f"{unique_id}{ext}"
-    storage_path = os.path.join(directory, storage_filename)
-    
+    storage_path = os.path.join(directory, storage_filename).replace("\\", "/")
+
+
     sha256_hash = hashlib.sha256()
     file_size = 0
     

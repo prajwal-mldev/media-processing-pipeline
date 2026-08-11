@@ -36,8 +36,9 @@ def process_image_task(self, image_id: str):
         from app.db.models import AnalysisResult
         from sqlalchemy.exc import IntegrityError
         
-        pipeline_output = run_analysis_pipeline(image.storage_path, image.id, db)
-        
+        image_path = image.storage_path.replace("\\", "/")
+        pipeline_output = run_analysis_pipeline(image_path, image.id, db)
+
         processing_time_ms = (time.time() - start_time) * 1000
         pipeline_output["summary"]["processing_time_ms"] = round(processing_time_ms, 2)
         
