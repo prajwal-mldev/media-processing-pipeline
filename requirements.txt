@@ -1,0 +1,22 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg[binary]
+pydantic-settings
+pydantic
+alembic
+# Queue & Testing
+celery
+redis
+pytest
+pytest-asyncio
+httpx
+
+# Feature: Phase 3 Image Analysis
+opencv-python-headless
+Pillow
+imagehash
+pytesseract
+python-multipart
+python-magic
+python-magic-bin
