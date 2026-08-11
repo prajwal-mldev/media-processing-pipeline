@@ -1,3 +1,4 @@
+
 # Intelligent Media Processing Pipeline
 
 A resilient, asynchronous media processing backend designed for scalability and fault tolerance. Built natively with FastAPI, PostgreSQL, and Celery Queue processing.
@@ -82,3 +83,6 @@ The pipeline has been hardened to meet production deployment standards:
 - **Microservice Correlators**: Extended FastAPI HTTP protocols by appending `X-Request-ID` middleware metrics across the lifecycle routing logs.
 - **Observability Readiness**: Specialized `/health` and `/readiness` checks actively ping PostgreSQL contexts gracefully, returning `degraded` behaviors rather than absolute disconnects if the infrastructure stutters. 
 - **Idempotency**: The internal Celery processor natively mitigates worker node `IntegrityError` collisions by strictly mapping `AnalysisResult.image_id` with a `unique=True` relationship preventing ghost processes over dual-execution.
+=======
+# media-processing-pipeline
+Asynchronous image processing and analysis pipeline built with FastAPI, PostgreSQL, Redis, Celery, OpenCV, pHash, and OCR.
