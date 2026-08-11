@@ -15,3 +15,11 @@ env/
 
 .DS_Store
 Thumbs.db
+
+# Generated storage
+storage/
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
